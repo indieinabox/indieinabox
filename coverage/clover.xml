@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1795870487">
-  <project timestamp="1795870487" name="Clover Coverage">
+<coverage generated="1796046918">
+  <project timestamp="1796046918" name="Clover Coverage">
     <package name="Indieinabox\ActivityPub">
       <file name="/workspace/lumen/indieinabox/app/ActivityPub/ActivityBuilder.php">
         <class name="Indieinabox\ActivityPub\ActivityBuilder" namespace="Indieinabox\ActivityPub">
@@ -10764,7 +10764,7 @@
     <package name="Indieinabox\Media">
       <file name="/workspace/lumen/indieinabox/app/Media/AttachmentResolver.php">
         <class name="Indieinabox\Media\AttachmentResolver" namespace="Indieinabox\Media">
-          <metrics complexity="78" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="220" coveredstatements="178" elements="228" coveredelements="180"/>
+          <metrics complexity="79" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="220" coveredstatements="178" elements="228" coveredelements="180"/>
         </class>
         <line num="38" type="method" name="getVaultRoot" visibility="public" complexity="3" crap="3.03" count="39"/>
         <line num="40" type="stmt" count="39"/>
@@ -10980,21 +10980,21 @@
         <line num="400" type="stmt" count="3"/>
         <line num="401" type="stmt" count="3"/>
         <line num="402" type="stmt" count="3"/>
-        <line num="409" type="method" name="getThemeColors" visibility="private" complexity="5" crap="5.93" count="3"/>
+        <line num="409" type="method" name="getThemeColors" visibility="private" complexity="6" crap="7.33" count="3"/>
         <line num="411" type="stmt" count="3"/>
         <line num="412" type="stmt" count="3"/>
         <line num="413" type="stmt" count="3"/>
         <line num="414" type="stmt" count="3"/>
-        <line num="416" type="stmt" count="3"/>
-        <line num="418" type="stmt" count="0"/>
+        <line num="417" type="stmt" count="3"/>
         <line num="419" type="stmt" count="0"/>
         <line num="420" type="stmt" count="0"/>
-        <line num="424" type="stmt" count="3"/>
-        <line num="430" type="method" name="reset" visibility="public" complexity="1" crap="1" count="7"/>
-        <line num="432" type="stmt" count="7"/>
+        <line num="421" type="stmt" count="0"/>
+        <line num="425" type="stmt" count="3"/>
+        <line num="431" type="method" name="reset" visibility="public" complexity="1" crap="1" count="7"/>
         <line num="433" type="stmt" count="7"/>
         <line num="434" type="stmt" count="7"/>
-        <metrics loc="437" ncloc="361" classes="1" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="220" coveredstatements="178" elements="228" coveredelements="180"/>
+        <line num="435" type="stmt" count="7"/>
+        <metrics loc="438" ncloc="361" classes="1" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="220" coveredstatements="178" elements="228" coveredelements="180"/>
       </file>
       <file name="/workspace/lumen/indieinabox/app/Media/ImageProcessor.php">
         <class name="Indieinabox\Media\ImageProcessor" namespace="Indieinabox\Media">
@@ -26972,6 +26972,6 @@
       <line num="17" type="stmt" count="1"/>
       <metrics loc="18" ncloc="14" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="2" coveredstatements="2" elements="2" coveredelements="2"/>
     </file>
-    <metrics files="269" loc="56618" ncloc="47939" classes="236" methods="1471" coveredmethods="761" conditionals="0" coveredconditionals="0" statements="23842" coveredstatements="18456" elements="25313" coveredelements="19217"/>
+    <metrics files="269" loc="56619" ncloc="47939" classes="236" methods="1471" coveredmethods="761" conditionals="0" coveredconditionals="0" statements="23842" coveredstatements="18456" elements="25313" coveredelements="19217"/>
   </project>
 </coverage>
